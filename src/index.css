@@ -1,0 +1,156 @@
+:root {
+  --bg: #07070c;
+  --bg-elevated: #0e0e16;
+  --panel: #12121c;
+  --panel-2: #18182a;
+  --text-h: #f4f4ff;
+  --text: #b4b8d4;
+  --muted: #7c82a8;
+  --border: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --accent: #8b5cf6;
+  --accent-dim: rgba(139, 92, 246, 0.22);
+  --accent-glow: rgba(139, 92, 246, 0.35);
+  --mint: #34d399;
+  --mint-dim: rgba(52, 211, 153, 0.16);
+  --danger: #fb7185;
+  --danger-dim: rgba(251, 113, 133, 0.14);
+  --ok: #4ade80;
+  --font-sans: 'DM Sans', system-ui, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --shadow-soft: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-float: 0 24px 80px rgba(0, 0, 0, 0.55);
+
+  font: 15px/1.5 var(--font-sans);
+  letter-spacing: 0.01em;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 120% 80% at 0% -20%, rgba(139, 92, 246, 0.22), transparent 50%),
+    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(52, 211, 153, 0.1), transparent 45%),
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(99, 102, 241, 0.08), transparent 50%);
+  background-attachment: fixed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f4f5fc;
+    --bg-elevated: #ffffff;
+    --panel: #ffffff;
+    --panel-2: #f0f1fa;
+    --text-h: #0c0c14;
+    --text: #3d4158;
+    --muted: #6b7190;
+    --border: rgba(12, 12, 20, 0.1);
+    --border-strong: rgba(12, 12, 20, 0.16);
+    --accent: #6d28d9;
+    --accent-dim: rgba(109, 40, 217, 0.12);
+    --accent-glow: rgba(109, 40, 217, 0.2);
+    --mint: #059669;
+    --mint-dim: rgba(5, 150, 105, 0.12);
+    --danger: #e11d48;
+    --danger-dim: rgba(225, 29, 72, 0.1);
+    --ok: #16a34a;
+    --shadow-soft: 0 4px 24px rgba(15, 23, 42, 0.08);
+    --shadow-float: 0 24px 64px rgba(15, 23, 42, 0.12);
+    background-image:
+      radial-gradient(ellipse 100% 70% at 0% -10%, rgba(109, 40, 217, 0.14), transparent 52%),
+      radial-gradient(ellipse 80% 50% at 100% 0%, rgba(5, 150, 105, 0.1), transparent 48%);
+  }
+}
+
+[data-theme='dark'] {
+  --bg: #07070c;
+  --bg-elevated: #0e0e16;
+  --panel: #12121c;
+  --panel-2: #18182a;
+  --text-h: #f4f4ff;
+  --text: #b4b8d4;
+  --muted: #7c82a8;
+  --border: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --accent: #8b5cf6;
+  --accent-dim: rgba(139, 92, 246, 0.22);
+  --accent-glow: rgba(139, 92, 246, 0.35);
+  --mint: #34d399;
+  --mint-dim: rgba(52, 211, 153, 0.16);
+  --danger: #fb7185;
+  --danger-dim: rgba(251, 113, 133, 0.14);
+  --ok: #4ade80;
+  --shadow-soft: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-float: 0 24px 80px rgba(0, 0, 0, 0.55);
+  background-image:
+    radial-gradient(ellipse 120% 80% at 0% -20%, rgba(139, 92, 246, 0.22), transparent 50%),
+    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(52, 211, 153, 0.1), transparent 45%),
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(99, 102, 241, 0.08), transparent 50%);
+}
+
+[data-theme='light'] {
+  --bg: #f4f5fc;
+  --bg-elevated: #ffffff;
+  --panel: #ffffff;
+  --panel-2: #f0f1fa;
+  --text-h: #0c0c14;
+  --text: #3d4158;
+  --muted: #6b7190;
+  --border: rgba(12, 12, 20, 0.1);
+  --border-strong: rgba(12, 12, 20, 0.16);
+  --accent: #6d28d9;
+  --accent-dim: rgba(109, 40, 217, 0.12);
+  --accent-glow: rgba(109, 40, 217, 0.2);
+  --mint: #059669;
+  --mint-dim: rgba(5, 150, 105, 0.12);
+  --danger: #e11d48;
+  --danger-dim: rgba(225, 29, 72, 0.1);
+  --ok: #16a34a;
+  --shadow-soft: 0 4px 24px rgba(15, 23, 42, 0.08);
+  --shadow-float: 0 24px 64px rgba(15, 23, 42, 0.12);
+  background-image:
+    radial-gradient(ellipse 100% 70% at 0% -10%, rgba(109, 40, 217, 0.14), transparent 52%),
+    radial-gradient(ellipse 80% 50% at 100% 0%, rgba(5, 150, 105, 0.1), transparent 48%);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+body {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--text-h);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
